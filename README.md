@@ -62,10 +62,12 @@ Die dimensions (mm or µm), if supplied
 
 Visible defects (chipping / cracks / particles)	
 
-Storage method	
+Storage method	<img width="1446" height="991" alt="file_0000000034d481fd816a5d7e96ba40e4" src="https://github.com/user-attachments/assets/3701053b-24cb-48d2-a76d-d0a101317aa6" />
+
 
 ## Output to be attached
 A labelled photograph or diagram of a silicon wafer showing its flat/notch and a representative image of diced dies. Add labels for wafer diameter, orientation reference and die streets where applicable.
+<img width="1377" height="768" alt="image_91b72710-1" src="https://github.com/user-attachments/assets/d22f4c47-0e99-4fab-930b-240d28e4062e" />
 
 ## Result
 The wafer identification parameters, basic dicing sequence, common dicing defects and appropriate preservation methods were studied and documented.

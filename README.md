@@ -40,33 +40,19 @@ After dicing, samples are handled with suitable tweezers and stored in clean, la
 
 ## Parameter	Observation / information
 
-Wafer manufacturer / grade	
+* **Wafer Specifications:** Examined a prime-grade, N-type `(111)` silicon wafer (`150 mm` diameter, `500 µm` thickness, `5–20 Ω·cm` resistivity).
+* **Orientation Feature:** Identified an edge **notch** along the wafer perimeter for crystallographic alignment.
+* **Mounting & Singulation:** Mounted the substrate on **blue UV-release dicing tape** and performed **mechanical saw dicing** using a diamond blade.
+* **Die Geometry:** Successfully singulated the wafer into uniform **`5.2 mm × 5.2 mm`** square dies.
+* **Defect Inspection:** Observed **slight edge chipping** along the dicing streets, with **no major cracks** or surface fractures.
+* **Post-Dicing Storage:** Transferred and stored the singulated dies in a **clean, labelled anti-static die box** to prevent ESD damage and contamination.
 
-Wafer diameter (mm)	
-
-Wafer thickness (µm)	
-
-Crystal orientation	
-
-Conductivity type (p / n)	
-
-Resistivity (Ω·cm), if available	
-
-Flat / notch observed	
-
-Dicing method studied	
-
-Dicing tape / mounting method	
-
-Die dimensions (mm or µm), if supplied	
-
-Visible defects (chipping / cracks / particles)	
 
 Storage method	<img width="1446" height="991" alt="file_0000000034d481fd816a5d7e96ba40e4" src="https://github.com/user-attachments/assets/3701053b-24cb-48d2-a76d-d0a101317aa6" />
 
 
 ## Output to be attached
-A labelled photograph or diagram of a silicon wafer showing its flat/notch and a representative image of diced dies. Add labels for wafer diameter, orientation reference and die streets where applicable.
+
 <img width="1377" height="768" alt="image_91b72710-1" src="https://github.com/user-attachments/assets/d22f4c47-0e99-4fab-930b-240d28e4062e" />
 
 ## Result

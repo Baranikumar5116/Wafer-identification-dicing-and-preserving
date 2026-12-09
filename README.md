@@ -48,8 +48,22 @@ After dicing, samples are handled with suitable tweezers and stored in clean, la
 * **Post-Dicing Storage:** Transferred and stored the singulated dies in a **clean, labelled anti-static die box** to prevent ESD damage and contamination.
 
 
-Storage method	<img width="1446" height="991" alt="file_0000000034d481fd816a5d7e96ba40e4" src="https://github.com/user-attachments/assets/3701053b-24cb-48d2-a76d-d0a101317aa6" />
+Storage method
 
+| Parameter | Observation / Information |
+|---|---|
+| Wafer manufacturer / grade | Silicon (Prime grade) |
+| Wafer diameter (mm) | 150 mm |
+| Wafer thickness (µm) | 500 µm |
+| Crystal orientation | (111) |
+| Conductivity type (p / n) | N-type |
+| Resistivity (Ω·cm), if available | 5–20 Ω·cm |
+| Flat / notch observed | Notch |
+| Dicing method studied | Mechanical saw dicing (diamond blade) |
+| Dicing tape / mounting method | UV-release dicing tape (blue) |
+| Die dimensions (mm or µm), if supplied | 5.2 mm × 5.2 mm |
+| Visible defects (chipping / cracks / particles) | Slight edge chipping; no major cracks |
+| Storage method | Stored in an anti-static die box (clean and labelled) |
 
 ## Output to be attached
 
